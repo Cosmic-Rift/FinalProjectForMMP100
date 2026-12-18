@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sunken Keep</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <h1>The Sunken Keep</h1>
+  <h2>The Flooded Crypt</h2>
+  <audio src="audio/to_arms.ogg" loop></audio>
+  <p>The stairs end in a crypt full of black water. You wade in up to your knees, and something grabs your ankle and pulls!</p>
+  <div id="timer"></div>
+  <a class="choice" href="page_03.html">Stab down into the water</a>
+  <a class="choice" href="page_11.html">Try to pull free</a>
+</main>
+<script src="js/timer.js"></script>
+<script>startTimer(6, 'page_11.html');</script>
+<script src="js/sound.js"></script>
+</body>
+</html>

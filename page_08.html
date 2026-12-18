@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sunken Keep</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <h1>The Sunken Keep</h1>
+  <h2>The Warden Wakes!</h2>
+  <audio src="audio/to_arms.ogg" loop></audio>
+  <p>Blue fire fills the skeleton's eyes, and the ceiling starts to crack. Gold coins spill across the shaking floor.</p>
+  <div id="timer"></div>
+  <a class="choice" href="page_09.html">Run for the exit</a>
+  <a class="choice" href="page_13.html">Grab some gold first</a>
+</main>
+<script src="js/timer.js"></script>
+<script>startTimer(4, 'page_13.html');</script>
+<script src="js/sound.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background: #152a2b;
+  color: #ece3cf;
+  font: 20px/1.6 Georgia, serif;
+}
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+h1 {
+  color: #ffad4d;
+  font-size: 1rem;
+}
+
+img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  max-height: 45vh;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.choice {
+  --edge: #6f9894;
+  position: relative;
+  display: block;
+  margin-top: 0.75rem;
+  padding: 0.7rem 1rem 0.7rem 2.6rem;
+  color: inherit;
+  text-decoration: none;
+  background: #0e1d1d;
+  border: 4px double var(--edge);
+  border-radius: 6px;
+}
+.choice::before {
+  content: "\25B8";
+  position: absolute;
+  left: 1.1rem;
+  color: var(--edge);
+}
+.choice:hover,
+.choice:focus-visible {
+  --edge: #ffad4d;
+  outline: none;
+}
+.choice:active {
+  transform: translateY(1px);
+}
+
+.sound-button {
+  margin-top: 1rem;
+  padding: 0.35rem 0.8rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: #ffad4d;
+  background: none;
+  border: 3px double #ffad4d;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#timer {
+  height: 6px;
+  margin-top: 1.5rem;
+  background: #ffad4d;
+  transition: width 0.1s linear;
+}
+
+body.game-over {
+  background: #7a1212;
+  animation: turn-red 0.8s;
+}
+@keyframes turn-red {
+  from { background: #152a2b; }
+}
+.game-over .choice {
+  --edge: #c0574c;
+  background: #4a0b0b;
+}
+.game-over .choice:hover,
+.game-over .choice:focus-visible {
+  --edge: #ffad4d;
+}
